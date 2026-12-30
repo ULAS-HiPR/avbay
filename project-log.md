@@ -30,3 +30,15 @@ preserves how it changes.
   panel (D-21Nov.4); the arm-switch headers (D-21Nov.12); the umbilical's
   Churro end, J801 (D-22Nov.6); the PROP and ACT branches retry after a fault
   and limit at 19.4 A minimum (D-22Nov.4), whichever of these applies here.
+
+## 30 December 2026: first requirements, and the pages catch up with Ogma2
+
+- Seán: the two harness rules of 22 and 26 December go into this repository's requirements (R-1 to R-3).
+- The eight things the panel has to provide for the valve power switch come from Fajita (R-20 to R-27). They're proposals:
+  the key may carry five servos instead of nine, with a 25 A fuse instead of 30 A.
+- What Ogma2 already said about the panel is written out, split by rocket: both, EuRoC only, Ériú only.
+- `current-system.md` still described the vehicle of 22 November. Put right: one pyro arm switch, not two; the umbilical
+  is two contacts at 5 V, for charging only; Churro has no on/off loops and no valve power; Burrito's USB-C reaches the
+  panel; Ériú's panel is on the av-bay; the boards are joined by leads and no longer bolted edge to edge.
+- O-8 has a proposed answer; O-6 and O-7 are narrower.
+- Drafted for Alex. He decides.
