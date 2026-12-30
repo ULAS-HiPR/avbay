@@ -42,3 +42,5 @@ preserves how it changes.
   panel; Ériú's panel is on the av-bay; the boards are joined by leads and no longer bolted edge to edge.
 - O-8 has a proposed answer; O-6 and O-7 are narrower.
 - Drafted for Alex. He decides.
+- Checked against Ogma2 and the rules before Alex's review, and three rows changed. R-4 now says where the boards as drawn
+  don't meet it yet. R-15 has IREC's rule for hearing the sounder. R-19 covers every wire past the nitrous tank.
