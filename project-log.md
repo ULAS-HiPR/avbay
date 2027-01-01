@@ -44,3 +44,24 @@ preserves how it changes.
 - Drafted for Alex. He decides.
 - Checked against Ogma2 and the rules before Alex's review, and three rows changed. R-4 now says where the boards as drawn
   don't meet it yet. R-15 has IREC's rule for hearing the sounder. R-19 covers every wire past the nitrous tank.
+
+## 31 December 2026: Churro's avionics battery gets a plug of its own
+
+- Ogma2 D-31Dec.2: J601 and J604 are Nano-Fits, so the avionics battery's plug fits its own socket alone and the lead to
+  Burrito has the same plug at both ends. On paper that meets R-4 for the power sockets, except two pairs: the
+  umbilical's plug and Burrito's on/off socket, which is still open, and the actuator's and the CATS Vega's batteries,
+  which need labels.
+- Ogma2 D-31Dec.1: Churro's plugs aren't tried in each other's sockets before the order. R-4 compares that family on
+  paper and keeps the trial by hand for every other connector, on the first boards for Burrito and Churro. R-27 names
+  its own trial.
+- R-5 names the plugs of Churro's leads.
+- For the bay's CAD: the latches of J601 and J604 stand 1.4 mm past Churro's long edge.
+
+## 1 January 2027: the cable pipe is 15 mm inside, and EuRoC's panel has no USB
+
+- Ogma2 D-31Dec.4: on EuRoC's rocket the pipe through each tank is 18 mm outside and 15 mm inside (Jay's figure, agreed
+  by Seán on 31 December). R-32 says what has to fit in it, and how to try it before the tanks are made.
+- Ogma2 D-1Jan.1: on EuRoC's rocket Burrito's USB-C stays in the av-bay. R-12 covers both rockets, and asks for the mode
+  to be read before EuRoC's bay is closed. R-26 drops the USB.
+- Fajita's page changed on 31 December: five servos on the key, not nine, and a 25 A fuse. R-20, R-26, R-27 and the
+  paragraph above them follow it.
