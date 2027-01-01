@@ -30,9 +30,9 @@ Decisions about the core that bind Avbay live in [Ogma2's decisions](https://git
 | O-3 | The drogue joint above the module | James |  |
 | O-4 | Wires and the charging bus through the RADAX joints (Anav thinks wires pass through) | Alex, Anav |  |
 | O-5 | Interference from our electronics on the quantum magnetometer | Arnav |  |
-| O-6 | Switch and plug parts; the panel's position and height; the raceway route | Alex |  |
-| O-7 | How the umbilical is pulled; its charging contacts | Jay, propulsion |  |
-| O-8 | Where the E1 valve disconnect sits | Alex with Fajita |  |
+| O-6 | Switch and plug parts; the panel's position and height; the wires' route | Alex | No raceways: the wires go through the tanks' downcomer (Ogma2's current system). What each switch has to carry is in the [requirements](docs/requirements/README.md) |
+| O-7 | How the umbilical is pulled | Jay, propulsion | Its contacts are settled: two, 5 V at up to 3 A (Ogma2 D-14Dec.7, D-16Dec.5) |
+| O-8 | Where the E1 valve disconnect sits | Alex with Fajita | Proposed 30 December: a keyed switch on the access panel, in the valve servos' wire (Fajita's [pull request 1](https://github.com/ULAS-HiPR/fajita/pull/1); R-20 to R-27). Still open: which switch, and where on the panel |
 
 ## Replaced
 
